@@ -1,0 +1,5 @@
+*********************************
+Welcome to the VigilantFlag wiki!
+*********************************
+
+VigilantFlag is a distributed US Federal Emergency Management Agency (FEMA) National Incident Management System (NIMS) Incident Command System (ICS) compliant management and training system.
